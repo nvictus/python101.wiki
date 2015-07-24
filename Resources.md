@@ -13,4 +13,6 @@
 # Scientific Python
 
 - Scipy lecture notes: https://scipy-lectures.github.io/
-- Jupyter (not just Python): http://jupyter.org/
+- Jupyter (not just Python): http://jupyter.org/, http://nbviewer.ipython.org/
+- http://ipython-books.github.io/
+
