@@ -11,8 +11,10 @@
 - Invent with Python, a series of books by Al Sweigart: http://inventwithpython.com/
 
 
-# Scientific Python
+# Python for scientists
 
+- [Software carpentry](http://software-carpentry.org/lessons.html)
+- Numpy tutorial: http://wiki.scipy.org/Tentative_NumPy_Tutorial
 - Scipy lecture notes: https://scipy-lectures.github.io/
 - Jupyter (not just Python): http://jupyter.org/, http://nbviewer.ipython.org/
 - http://ipython-books.github.io/
