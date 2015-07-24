@@ -1,6 +1,6 @@
 # Learning the Python language
 
-## Tutorials
+## Tutorials and lectures
 
 - Chuck Severance's (Python for Informatics) video lectures and material are fantastic! http://pythonlearn.com/
 
