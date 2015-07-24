@@ -3,6 +3,7 @@
 ## Tutorials and lectures
 
 - Chuck Severance's (Python for Informatics) video lectures and material are fantastic! http://pythonlearn.com/
+- [46 Simple Python exercises](http://www.ling.gu.se/~lager/python_exercises.html) from Torbjörn Lager. 
 
 ## Online textbooks
 - Mark Pilgrim's _Dive Into Python_ book: http://www.diveintopython3.net/
