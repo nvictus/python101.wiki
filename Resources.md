@@ -1,0 +1,16 @@
+# Learning the Python language
+
+## Tutorials
+
+- Chuck Severance's (Python for Informatics) video lectures and material are fantastic! http://pythonlearn.com/
+
+## Online textbooks
+- Mark Pilgrim's _Dive Into Python_ book: http://www.diveintopython3.net/
+- Allen Downey's _Think Python_ book: http://www.greenteapress.com/thinkpython/
+- Invent with Python, a series of books by Al Sweigart: http://inventwithpython.com/
+
+
+# Scientific Python
+
+- Scipy lecture notes: https://scipy-lectures.github.io/
+- Jupyter (not just Python): http://jupyter.org/
