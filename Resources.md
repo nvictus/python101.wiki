@@ -2,6 +2,7 @@
 
 ## Tutorials and lectures
 
+- The [Official Python Tutorial](https://docs.python.org/3.5/tutorial/)
 - Chuck Severance's (Python for Informatics) video lectures and material are fantastic! http://pythonlearn.com/
 - [46 Simple Python exercises](http://www.ling.gu.se/~lager/python_exercises.html) from Torbjörn Lager. 
 
