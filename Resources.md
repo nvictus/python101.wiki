@@ -20,5 +20,5 @@
 - Scipy lecture notes: https://scipy-lectures.github.io/
 - Jupyter (not just Python): http://jupyter.org/, http://nbviewer.ipython.org/
 - [Books](http://ipython-books.github.io/) on IPython and the notebook by [Cyrille Roissant](http://cyrille.rossant.net/)
-- [Intro to Python slides](https://docs.google.com/presentation/d/1vK6MSUu2WrcVAHqX3tyHN8dXn0gKFbIHsMCWO7ifLRM/edit?usp=sharing) by my colleague, Maxim Imakaev, with opinionated discussions of strengths and weaknesses of different approaches to doing data analysis.
+- [Intro to Python slides](https://docs.google.com/presentation/d/1vK6MSUu2WrcVAHqX3tyHN8dXn0gKFbIHsMCWO7ifLRM/edit?usp=sharing) by my colleague, Maxim Imakaev, with opinionated discussions of strengths and weaknesses of different approaches and tools for doing data analysis.
 
