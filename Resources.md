@@ -15,6 +15,7 @@
 
 # Python for scientists
 
+- [Python 3 for scientists](https://python-3-for-scientists.readthedocs.io/en/latest/).
 - [Software carpentry](http://software-carpentry.org/lessons.html) is an organization that teaches researchers software skills. Here's a [tutorial](http://swcarpentry.github.io/python-novice-inflammation/) on data analysis using Python.
 - Numpy tutorial: http://wiki.scipy.org/Tentative_NumPy_Tutorial
 - Scipy lecture notes: https://scipy-lectures.github.io/
