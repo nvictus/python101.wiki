@@ -6,11 +6,15 @@
 - Chuck Severance's (Python for Informatics) video lectures and material are fantastic! http://pythonlearn.com/
 - [46 Simple Python exercises](http://www.ling.gu.se/~lager/python_exercises.html) from Torbjörn Lager.
 - Sphinx-based tutorial, [learning-python](http://learning-python.readthedocs.org/en/latest/index.html), by Huang Hao.
+- Codecademy's Python course
+- SoloLearn's Python 3 course
+- Cousera, EdX, Udacity,...
 
 ## Online textbooks
 - Mark Pilgrim's _Dive Into Python_ book: http://www.diveintopython3.net/
 - Allen Downey's _Think Python_ book: http://www.greenteapress.com/thinkpython/
-- Invent with Python, a series of books by Al Sweigart: http://inventwithpython.com/
+- _Invent with Python_, a series of books by Al Sweigart: http://inventwithpython.com/
+- Zed A. Shaw's _Learn Python the Hard Way_: http://learnpythonthehardway.org/book/
 
 
 # Python for scientists
